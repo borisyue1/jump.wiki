@@ -34,11 +34,11 @@ There are no levels; it's an infinite upwards scroller.
 ## MVP Milestones
 ### Week 1 (7/6 - 7/10/2015) - _setting up scenes and basic gameplay_
 * Implement platformer physics
-  * Add gravity to all player
+  * Add gravity to player
   * Entity movement
-    * Jump off drawn line
+    * Jumping off drawn line
 * Finish swiping detection for drawing line
-*Have camera follow player somehow
+* Have camera follow player somehow
 
 ### Week 2 (7/13 - 7/17/2015) - _getting monsters and obstacles_
 * Get monsters and obstacles(don't have to be good yet)
