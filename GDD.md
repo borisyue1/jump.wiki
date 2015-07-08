@@ -14,10 +14,11 @@ There are no levels; it's an infinite upwards scroller.
 * Game Over/Play again
 * Maybe an upgrade shop
 
-### Controls/Input
+### Controls
 * Swipe based controls
   * Swipe to draw a line
- ### Classes/CCBs
+
+### Classes/CCBs
 * Scenes
   * Main Menu
   * Gameplay
