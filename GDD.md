@@ -55,4 +55,4 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 4 (???) - _???_
 * add sound
- 
+* play and game over scene
