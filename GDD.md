@@ -47,13 +47,12 @@ There are no levels; it's an infinite upwards scroller.
 * Find algorithm to update score label 
 * Maybe playtest?
 
-### Week 3 (7/18 - ???) - _polishing_
+### Week 3 (7/20 - 24) - _polishing_
 * polish player animation( such as blinking or looking up when jumping)
 * polish monster and obstacle animations
-* other stuff i haven't thought of yet
 * improve background images
 * polish the line that player jumps off of(get different image)
 
-### Week 4 (???) - _???_
+### Week 4 (7/27-7/31) - _finishing polishing_
 * add sound
-* play and game over scene
+* make main menu and game over scene
