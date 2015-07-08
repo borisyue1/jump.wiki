@@ -48,13 +48,14 @@ There are no levels; it's an infinite upwards scroller.
 * Maybe playtest?
 
 ### Week 5 (7/20 - 24) - _polishing_
-* polish player animation( such as blinking or looking up when jumping)
-* polish monster and obstacle animations
+* add sound
+* make main menu and game over scene
 * improve background images
 * polish the line that player jumps off of(get different image)
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-* add sound
-* make main menu and game over scene
+
+* polish player animation( such as blinking or looking up when jumping)
+* polish monster and obstacle animations
 
 ### Week 7 (???)
