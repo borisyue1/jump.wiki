@@ -32,7 +32,7 @@ There are no levels; it's an infinite upwards scroller.
     * Possibly power-ups(such as rockets)
 
 ## MVP Milestones
-### Week 1 (7/6 - 7/10/2015) - _setting up scenes and basic gameplay_
+### Week 3 (7/6 - 7/10/2015) - _setting up scenes and basic gameplay_
 * Implement platformer physics
   * Add gravity to player
   * polish gravity(can make player jump sideways)
@@ -41,20 +41,20 @@ There are no levels; it's an infinite upwards scroller.
 * Finish swiping detection for drawing line
 * Have camera follow player somehow
 
-### Week 2 (7/13 - 7/17/2015) - _getting monsters and obstacles_
+### Week 4 (7/13 - 7/17/2015) - _getting monsters and obstacles_
 * Get monsters and obstacles(don't have to be good yet)
 * Collision detection between obstacles, monsters and character
 * Find algorithm to update score label 
 * Maybe playtest?
 
-### Week 3 (7/20 - 24) - _polishing_
+### Week 5 (7/20 - 24) - _polishing_
 * polish player animation( such as blinking or looking up when jumping)
 * polish monster and obstacle animations
 * improve background images
 * polish the line that player jumps off of(get different image)
 
-### Week 4 (7/27-7/31) - _finishing polishing_
+### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
 * make main menu and game over scene
 
-### Week 5 (???)
+### Week 7 (???)
