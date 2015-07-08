@@ -1,5 +1,5 @@
 ### Objective
-Survive as long as possible by drawing lines for the character to jump off of. There will be monsters and obstacles, and the lines can also be used to protect the character from them.
+Try to get as high as possible by drawing lines for the character to jump off of. There will be monsters and obstacles, and the lines can also be used to protect the character from them.
 
 ### Gameplay Mechanics
 The player can draw lines by swiping his or her fingers across the screen. Monsters can be killed(??not sure if I want to do this yet) by swiping a line through them. If the player hits a monster, obstacle, or falls down, he loses. If there is time, an upgrade shop and power-ups will be added. 
