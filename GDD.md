@@ -47,7 +47,8 @@ There are no levels; it's an infinite upwards scroller.
 * Maybe playtest?
 
 ### Week 3 (7/18 - ???) - _polishing_
-* polish player animation
+* polish player animation( such as blinking or looking up when jumping)
 * polish monster and obstacle animations
 * other stuff i haven't thought of yet
+* improve background images
  
