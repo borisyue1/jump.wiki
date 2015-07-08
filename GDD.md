@@ -35,6 +35,7 @@ There are no levels; it's an infinite upwards scroller.
 ### Week 1 (7/6 - 7/10/2015) - _setting up scenes and basic gameplay_
 * Implement platformer physics
   * Add gravity to player
+  * polish graphics(can jump sideways)
   * Entity movement
     * Jumping off drawn line
 * Finish swiping detection for drawing line
