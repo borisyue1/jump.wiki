@@ -51,4 +51,5 @@ There are no levels; it's an infinite upwards scroller.
 * polish monster and obstacle animations
 * other stuff i haven't thought of yet
 * improve background images
+* polish the line that player jumps off of(get different image)
  
