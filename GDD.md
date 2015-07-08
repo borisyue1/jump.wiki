@@ -1,1 +1,52 @@
-Welcome to the jump wiki!
+### Objective
+Survive as long as possible by drawing lines for the character to jump off of. There will be monsters and obstacles, and the lines can also be used to protect the character from them.
+
+### Gameplay Mechanics
+The player can draw lines by swiping his or her fingers across the screen. Monsters can be killed(??not sure if I want to do this yet) by swiping a line through them. If the player hits a monster, obstacle, or falls down, he loses. If there is time, an upgrade shop and power-ups will be added. 
+
+### Level Design
+There are no levels; it's an infinite upwards scroller.
+
+## Technical
+### Scenes
+* Main Menu 
+* Gameplay
+* Game Over/Play again
+* Maybe an upgrade shop
+
+### Controls/Input
+* Swipe based controls
+  * Swipe to draw a line
+ ### Classes/CCBs
+* Scenes
+  * Main Menu
+  * Gameplay
+  * Game Over/Play again
+* Nodes/Sprites
+  * Entity
+    * Player
+    * Monsters
+  * WorldObject 
+    * Obstacles(maybe falling rocks?)
+    * Possibly power-ups(such as rockets)
+
+## MVP Milestones
+### Week 1 (7/6 - 7/10/2015) - _setting up scenes and basic gameplay_
+* Implement platformer physics
+  * Add gravity to all player
+  * Entity movement
+    * Jump off drawn line
+* Finish swiping detection for drawing line
+*Have camera follow player somehow
+
+### Week 2 (7/13 - 7/17/2015) - _getting monsters and obstacles_
+* Get monsters and obstacles(don't have to be good yet)
+* Collision detection between obstacles, monsters and character
+* Find algorithm to update score label 
+* Maybe playtest?
+
+### Week 3 (7/18 - ???) - _polishing_
+* polish player animation
+* polish monster and obstacle animations
+* other stuff i haven't thought of yet
+ 
