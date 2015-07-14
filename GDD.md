@@ -44,7 +44,7 @@ There are no levels; it's an infinite upwards scroller.
 ### Week 4 (7/13 - 7/17/2015) - _getting monsters and obstacles_
 * Get monsters and obstacles(don't have to be good yet)
 * Collision detection between obstacles, monsters and character
-* Powerups
+* Powerups(slo-mo if there's time)
 * improve background images
 * Maybe playtest?
 
