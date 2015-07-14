@@ -45,12 +45,13 @@ There are no levels; it's an infinite upwards scroller.
 * Get monsters and obstacles(don't have to be good yet)
 * Collision detection between obstacles, monsters and character
 * Find algorithm to update score label 
+* improve background images
 * Maybe playtest?
 
 ### Week 5 (7/20 - 24) - _polishing_
 * add sound
+* animate game over collisions
 * make main menu and game over scene
-* improve background images
 * polish the line that player jumps off of(get different image)
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
