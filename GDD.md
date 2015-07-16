@@ -46,18 +46,16 @@ There are no levels; it's an infinite upwards scroller.
 * Collision detection between obstacles, monsters and character
 * Powerups(slo-mo if there's time)
 * improve background images
-* Maybe playtest?
 
 ### Week 5 (7/20 - 24) - _polishing_
-* add sound
+* finish power-ups
 * maybe kill enemies with swipe?
 * animate game over collisions
 * make main menu and game over scene
-* polish the line that player jumps off of(get different image)
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-
-* polish player animation( such as blinking or looking up when jumping)
+* add sound
+* polish the line that player jumps off of(get different image)
 * polish monster and obstacle animations
 
 ### Week 7 (???)
