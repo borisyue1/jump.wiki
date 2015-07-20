@@ -48,7 +48,7 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 5 (7/20 - 24) - _polishing_
 * kill enemies with swipe
-* improve background images
+* improve background images(planets)
 * animate game over collisions
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
