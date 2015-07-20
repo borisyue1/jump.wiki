@@ -47,7 +47,7 @@ There are no levels; it's an infinite upwards scroller.
 * Powerups(slo-mo if there's time)
 
 ### Week 5 (7/20 - 24) - _polishing_
-* kill enemies with swipe
+* boost particles
 * improve background images(planets)
 * animate game over collisions
 
