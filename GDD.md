@@ -47,14 +47,14 @@ There are no levels; it's an infinite upwards scroller.
 * Powerups(slo-mo if there's time)
 
 ### Week 5 (7/20 - 24) - _polishing_
-* boost particles
 * improve background images(planets)
+* make main menu and game over scene
 * animate game over collisions
 * fix lag
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
-* make main menu and game over scene
+* boost particles
 * polish the line that player jumps off of(get different image)
 * polish monster and obstacle animations
 
