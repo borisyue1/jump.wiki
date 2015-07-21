@@ -50,6 +50,7 @@ There are no levels; it's an infinite upwards scroller.
 * boost particles
 * improve background images(planets)
 * animate game over collisions
+* fix lag
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
