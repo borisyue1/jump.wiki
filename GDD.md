@@ -50,7 +50,6 @@ There are no levels; it's an infinite upwards scroller.
 * improve background images(planets)
 * make main menu and game over scene
 * long line powerups
-* fix lag
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
