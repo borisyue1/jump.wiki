@@ -54,7 +54,7 @@ There are no levels; it's an infinite upwards scroller.
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
 * boost particles
-* polish the line that player jumps off of(get different image)
-* polish monster and obstacle animations
+* get sharing and leaderboards
+* maybe store?
 
 ### Week 7 (???)
