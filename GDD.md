@@ -49,11 +49,12 @@ There are no levels; it's an infinite upwards scroller.
 ### Week 5 (7/20 - 24) - _polishing_
 * improve background images(planets)
 * get tutorial swiping thing
+* connect to gamecenter
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * add sound
 * boost particles
-* get sharing and leaderboards
+* get sharing
 * maybe store?
 
 ### Week 7 (8/3-8/7)
