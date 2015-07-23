@@ -47,7 +47,6 @@ There are no levels; it's an infinite upwards scroller.
 * Powerups(slo-mo if there's time)
 
 ### Week 5 (7/20 - 24) - _polishing_
-* improve background images(planets)
 * get tutorial swiping thing
 * connect to gamecenter
 
