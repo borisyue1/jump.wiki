@@ -56,4 +56,5 @@ There are no levels; it's an infinite upwards scroller.
 * get sharing and leaderboards
 * maybe store?
 
-### Week 7 (???)
+### Week 7 (8/3-8/7)
+* make credits screen
