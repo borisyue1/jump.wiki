@@ -52,7 +52,7 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * get sharing
-* maybe store?
+* store and coins for upgrades
 
 ### Week 7 (8/3-8/7)
 * make credits screen
