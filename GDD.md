@@ -51,8 +51,8 @@ There are no levels; it's an infinite upwards scroller.
 * add sound
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-* get sharing
 * store and coins for upgrades
+* get sharing
 
 ### Week 7 (8/3-8/7)
 * make credits screen
