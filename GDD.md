@@ -47,11 +47,11 @@ There are no levels; it's an infinite upwards scroller.
 * Powerups(slo-mo if there's time)
 
 ### Week 5 (7/20 - 24) - _polishing_
-* connect to gamecenter
 * add sound
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
 * store and coins for upgrades
+* connect to gamecenter
 * get sharing
 
 ### Week 7 (8/3-8/7)
