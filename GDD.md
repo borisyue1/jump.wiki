@@ -56,3 +56,4 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 7 (8/3-8/7)
 * make credits screen
+* make ipad compatible
