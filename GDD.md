@@ -50,7 +50,6 @@ There are no levels; it's an infinite upwards scroller.
 * add sound
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-* connect to gamecenter
 * in app purchases
 * get sharing
 
