@@ -50,11 +50,11 @@ There are no levels; it's an infinite upwards scroller.
 * add sound
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-* store and coins for upgrades
 * connect to gamecenter
+* in app purchases
 * get sharing
 
 ### Week 7 (8/3-8/7)
 * make credits screen
 * make ipad compatible
-* if possible, touch moved draw line
+* get new text for high score
