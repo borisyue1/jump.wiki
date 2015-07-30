@@ -50,9 +50,12 @@ There are no levels; it's an infinite upwards scroller.
 * add sound
 
 ### Week 6 (7/27-7/31) - _finishing polishing_
-* in app purchases
-* get sharing
+* in app purchases(restore)
 
 ### Week 7 (8/3-8/7)
 * make credits screen
+* make icon
+
+### Week 8 (8/10-8/14)
 * make ipad compatible
+
