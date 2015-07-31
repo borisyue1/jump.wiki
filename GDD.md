@@ -53,7 +53,7 @@ There are no levels; it's an infinite upwards scroller.
 * in app purchases(restore)
 
 ### Week 7 (8/3-8/7)
-* push notifications
+* push notifications(maybe)
 * all the release stuff
 
 ### Week 8 (8/10-8/14)
