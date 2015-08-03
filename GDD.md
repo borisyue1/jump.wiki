@@ -53,10 +53,8 @@ There are no levels; it's an infinite upwards scroller.
 * in app purchases(restore)
 
 ### Week 7 (8/3-8/7)
-* launch image
-* try to think of new name
+* ship
 * make ipad compatible
-* all the release stuff
 
 ### Week 8 (8/10-8/14)
 * release stuff
