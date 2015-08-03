@@ -54,6 +54,7 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 7 (8/3-8/7)
 * push notifications(maybe)
+* tips?
 * all the release stuff
 
 ### Week 8 (8/10-8/14)
