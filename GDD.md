@@ -59,5 +59,5 @@ There are no levels; it's an infinite upwards scroller.
 * all the release stuff
 
 ### Week 8 (8/10-8/14)
-*release stuff
+* release stuff
 
