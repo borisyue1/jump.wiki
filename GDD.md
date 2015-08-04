@@ -57,5 +57,6 @@ There are no levels; it's an infinite upwards scroller.
 * make ipad compatible
 
 ### Week 8 (8/10-8/14)
-* release stuff
+* ipad compatible
+* cash sound
 
