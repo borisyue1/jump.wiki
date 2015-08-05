@@ -58,5 +58,6 @@ There are no levels; it's an infinite upwards scroller.
 
 ### Week 8 (8/10-8/14)
 * ipad compatible
+* mixpanel
 * cash sound
 
